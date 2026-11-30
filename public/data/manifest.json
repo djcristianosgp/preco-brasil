@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.11.29.1",
-  "generatedAt": "2026-11-29T09:11:22.260Z",
+  "dataVersion": "2026.11.30.1",
+  "generatedAt": "2026-11-30T09:16:03.599Z",
   "firstCollectionDate": "2026-01-01",
-  "latestCollectionDate": "2026-11-13",
-  "activeWindowStart": "2026-11-07",
-  "activeWindowEnd": "2026-11-13",
-  "totalDays": 144,
-  "totalSamplesProcessed": 468034,
+  "latestCollectionDate": "2026-11-27",
+  "activeWindowStart": "2026-11-21",
+  "activeWindowEnd": "2026-11-27",
+  "totalDays": 151,
+  "totalSamplesProcessed": 508460,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -20,9 +20,8 @@
   "connectorStatus": [
     {
       "name": "anp",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 81402
     },
     {
       "name": "aneel",
@@ -37,9 +36,8 @@
     },
     {
       "name": "conab-prohort",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 13138
     },
     {
       "name": "ibge-sinapi",
