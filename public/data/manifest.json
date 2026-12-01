@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.12.01.1",
-  "generatedAt": "2026-12-01T09:16:12.869Z",
+  "dataVersion": "2026.12.01.2",
+  "generatedAt": "2026-12-01T13:02:13.867Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-11-27",
   "activeWindowStart": "2026-11-21",
@@ -20,15 +20,13 @@
   "connectorStatus": [
     {
       "name": "anp",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 81402
     },
     {
       "name": "aneel",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 60610
     },
     {
       "name": "anvisa-cmed",
