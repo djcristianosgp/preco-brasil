@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.12.03.1",
-  "generatedAt": "2026-12-03T09:15:39.685Z",
+  "dataVersion": "2026.12.03.2",
+  "generatedAt": "2026-12-03T13:01:32.935Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-11-27",
   "activeWindowStart": "2026-11-21",
@@ -25,9 +25,8 @@
     },
     {
       "name": "aneel",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 60610
     },
     {
       "name": "anvisa-cmed",
@@ -36,9 +35,8 @@
     },
     {
       "name": "conab-prohort",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 13138
     },
     {
       "name": "ibge-sinapi",
