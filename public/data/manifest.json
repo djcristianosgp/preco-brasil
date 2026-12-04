@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.03.2",
-  "generatedAt": "2026-12-03T13:01:32.935Z",
+  "dataVersion": "2026.12.04.1",
+  "generatedAt": "2026-12-04T09:12:12.617Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-11-27",
   "activeWindowStart": "2026-11-21",
   "activeWindowEnd": "2026-11-27",
-  "totalDays": 154,
-  "totalSamplesProcessed": 509108,
+  "totalDays": 155,
+  "totalSamplesProcessed": 509324,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -25,8 +25,9 @@
     },
     {
       "name": "aneel",
-      "status": "ok",
-      "accepted": 60610
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "anvisa-cmed",
@@ -51,7 +52,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 229
+      "accepted": 230
     },
     {
       "name": "community-nfce",
