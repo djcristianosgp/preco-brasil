@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.04.2",
-  "generatedAt": "2026-12-04T13:03:06.387Z",
+  "dataVersion": "2026.12.05.1",
+  "generatedAt": "2026-12-05T09:10:42.914Z",
   "firstCollectionDate": "2026-01-01",
-  "latestCollectionDate": "2026-11-27",
-  "activeWindowStart": "2026-11-21",
-  "activeWindowEnd": "2026-11-27",
-  "totalDays": 155,
-  "totalSamplesProcessed": 509324,
+  "latestCollectionDate": "2026-12-04",
+  "activeWindowStart": "2026-11-28",
+  "activeWindowEnd": "2026-12-04",
+  "totalDays": 156,
+  "totalSamplesProcessed": 529462,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -21,7 +21,7 @@
     {
       "name": "anp",
       "status": "ok",
-      "accepted": 81402
+      "accepted": 80573
     },
     {
       "name": "aneel",
@@ -36,8 +36,9 @@
     },
     {
       "name": "conab-prohort",
-      "status": "ok",
-      "accepted": 13138
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "ibge-sinapi",
@@ -52,7 +53,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 230
+      "accepted": 231
     },
     {
       "name": "community-nfce",
