@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.07.2",
-  "generatedAt": "2026-12-07T13:02:14.699Z",
+  "dataVersion": "2026.12.08.1",
+  "generatedAt": "2026-12-08T09:11:14.809Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-04",
   "activeWindowStart": "2026-11-28",
   "activeWindowEnd": "2026-12-04",
-  "totalDays": 158,
-  "totalSamplesProcessed": 529894,
+  "totalDays": 159,
+  "totalSamplesProcessed": 530110,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -51,7 +51,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 231
+      "accepted": 232
     },
     {
       "name": "community-nfce",
