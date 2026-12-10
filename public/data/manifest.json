@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.09.2",
-  "generatedAt": "2026-12-09T13:02:04.957Z",
+  "dataVersion": "2026.12.10.1",
+  "generatedAt": "2026-12-10T09:13:17.366Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-04",
   "activeWindowStart": "2026-11-28",
   "activeWindowEnd": "2026-12-04",
-  "totalDays": 160,
-  "totalSamplesProcessed": 530326,
+  "totalDays": 161,
+  "totalSamplesProcessed": 530758,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -35,8 +35,9 @@
     },
     {
       "name": "conab-prohort",
-      "status": "ok",
-      "accepted": 13138
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "ibge-sinapi",
@@ -46,12 +47,12 @@
     {
       "name": "dieese-cesta",
       "status": "ok",
-      "accepted": 2160
+      "accepted": 2376
     },
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 233
+      "accepted": 234
     },
     {
       "name": "community-nfce",
