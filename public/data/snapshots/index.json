@@ -2,7 +2,7 @@
   "snapshots": [
     {
       "date": "2026-12-10",
-      "dataVersion": "2026.12.10.1",
+      "dataVersion": "2026.12.10.2",
       "latestCollectionDate": "2026-12-04",
       "totalSamples": 530758,
       "nationalAverages": {
@@ -29,7 +29,7 @@
         "ceasa-laranja-pera": 2.107,
         "ceasa-cenoura": 3.252,
         "ceasa-maca": 7.194,
-        "ceasa-alho": 20.251,
+        "ceasa-alho": 20.25,
         "med-dorflex": 28.036,
         "med-losartana": 27.301,
         "med-metformina": 42.392,
