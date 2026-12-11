@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.11.1",
-  "generatedAt": "2026-12-11T09:13:24.697Z",
+  "dataVersion": "2026.12.11.2",
+  "generatedAt": "2026-12-11T13:02:09.351Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-04",
   "activeWindowStart": "2026-11-28",
   "activeWindowEnd": "2026-12-04",
   "totalDays": 162,
-  "totalSamplesProcessed": 530974,
+  "totalSamplesProcessed": 530977,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -50,9 +50,8 @@
     },
     {
       "name": "bcb-ptax",
-      "status": "warning",
-      "accepted": 0,
-      "message": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+      "status": "ok",
+      "accepted": 235
     },
     {
       "name": "community-nfce",

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
-  "dataVersion": "2026.12.11.1",
+  "dataVersion": "2026.12.11.2",
   "latestCollectionDate": "2026-12-04",
-  "totalSamples": 530974,
+  "totalSamples": 530977,
   "nationalAverages": {
     "gasolina-comum": 6.489,
     "etanol": 4.516,
@@ -36,8 +36,8 @@
     "med-neosaldina": 51.378,
     "med-advil": 26.006,
     "med-sinvastatina": 31.888,
-    "sinapi-custo-m2": 2005.57,
-    "sinapi-materiais-m2": 1132.31,
-    "sinapi-mao-obra-m2": 873.26
+    "sinapi-custo-m2": 2010.15,
+    "sinapi-materiais-m2": 1135.5,
+    "sinapi-mao-obra-m2": 874.65
   }
 }
