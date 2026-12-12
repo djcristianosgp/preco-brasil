@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.11.2",
-  "generatedAt": "2026-12-11T13:02:09.351Z",
+  "dataVersion": "2026.12.12.1",
+  "generatedAt": "2026-12-12T09:11:59.072Z",
   "firstCollectionDate": "2026-01-01",
-  "latestCollectionDate": "2026-12-04",
-  "activeWindowStart": "2026-11-28",
-  "activeWindowEnd": "2026-12-04",
-  "totalDays": 162,
-  "totalSamplesProcessed": 530977,
+  "latestCollectionDate": "2026-12-11",
+  "activeWindowStart": "2026-12-05",
+  "activeWindowEnd": "2026-12-11",
+  "totalDays": 163,
+  "totalSamplesProcessed": 550793,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -21,7 +21,7 @@
     {
       "name": "anp",
       "status": "ok",
-      "accepted": 80573
+      "accepted": 79732
     },
     {
       "name": "aneel",
@@ -51,7 +51,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 235
+      "accepted": 236
     },
     {
       "name": "community-nfce",
