@@ -1,18 +1,18 @@
 {
-  "dataVersion": "2026.12.13.1",
-  "generatedAt": "2026-12-13T09:12:34.483Z",
+  "dataVersion": "2026.12.14.1",
+  "generatedAt": "2026-12-14T09:16:46.127Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-11",
   "activeWindowStart": "2026-12-05",
   "activeWindowEnd": "2026-12-11",
-  "totalDays": 164,
-  "totalSamplesProcessed": 551009,
+  "totalDays": 165,
+  "totalSamplesProcessed": 556735,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
   "cmedProductsIndexed": 10831,
   "energyFlag": {
-    "month": "2026-11-01",
+    "month": "2026-12-01",
     "name": "Verde",
     "additionalPerMwh": 0,
     "additionalPerKwh": 0
@@ -26,7 +26,7 @@
     {
       "name": "aneel",
       "status": "ok",
-      "accepted": 60610
+      "accepted": 66120
     },
     {
       "name": "anvisa-cmed",
@@ -51,8 +51,9 @@
     },
     {
       "name": "bcb-ptax",
-      "status": "ok",
-      "accepted": 236
+      "status": "warning",
+      "accepted": 0,
+      "message": "HTTP 503 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2026&dataFinal=14/12/2026"
     },
     {
       "name": "community-nfce",
