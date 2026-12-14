@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.12.14.1",
-  "generatedAt": "2026-12-14T09:16:46.127Z",
+  "dataVersion": "2026.12.14.2",
+  "generatedAt": "2026-12-14T13:02:37.298Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-11",
   "activeWindowStart": "2026-12-05",
@@ -35,9 +35,8 @@
     },
     {
       "name": "conab-prohort",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 13138
     },
     {
       "name": "ibge-sinapi",
