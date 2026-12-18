@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.12.18.1",
-  "generatedAt": "2026-12-18T09:09:52.208Z",
+  "dataVersion": "2026.12.18.2",
+  "generatedAt": "2026-12-18T13:02:50.373Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-11",
   "activeWindowStart": "2026-12-05",
@@ -25,8 +25,9 @@
     },
     {
       "name": "aneel",
-      "status": "ok",
-      "accepted": 66120
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "anvisa-cmed",
