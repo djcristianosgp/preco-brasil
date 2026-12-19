@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.18.2",
-  "generatedAt": "2026-12-18T13:02:50.373Z",
+  "dataVersion": "2026.12.19.1",
+  "generatedAt": "2026-12-19T09:08:45.929Z",
   "firstCollectionDate": "2026-01-01",
-  "latestCollectionDate": "2026-12-11",
-  "activeWindowStart": "2026-12-05",
-  "activeWindowEnd": "2026-12-11",
-  "totalDays": 169,
-  "totalSamplesProcessed": 557599,
+  "latestCollectionDate": "2026-12-18",
+  "activeWindowStart": "2026-12-12",
+  "activeWindowEnd": "2026-12-18",
+  "totalDays": 170,
+  "totalSamplesProcessed": 577205,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -21,13 +21,12 @@
     {
       "name": "anp",
       "status": "ok",
-      "accepted": 79732
+      "accepted": 78336
     },
     {
       "name": "aneel",
-      "status": "warning",
-      "accepted": 0,
-      "message": "fetch failed"
+      "status": "ok",
+      "accepted": 66120
     },
     {
       "name": "anvisa-cmed",
@@ -36,8 +35,9 @@
     },
     {
       "name": "conab-prohort",
-      "status": "ok",
-      "accepted": 13138
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "ibge-sinapi",
@@ -52,7 +52,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 240
+      "accepted": 241
     },
     {
       "name": "community-nfce",
