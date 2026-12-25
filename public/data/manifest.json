@@ -1,12 +1,12 @@
 {
-  "dataVersion": "2026.12.24.2",
-  "generatedAt": "2026-12-24T13:02:00.292Z",
+  "dataVersion": "2026.12.25.1",
+  "generatedAt": "2026-12-25T09:09:56.782Z",
   "firstCollectionDate": "2026-01-01",
   "latestCollectionDate": "2026-12-18",
   "activeWindowStart": "2026-12-12",
   "activeWindowEnd": "2026-12-18",
-  "totalDays": 175,
-  "totalSamplesProcessed": 580969,
+  "totalDays": 176,
+  "totalSamplesProcessed": 581185,
   "statesCovered": 27,
   "citiesCovered": 5512,
   "itemsCount": 35,
@@ -35,8 +35,9 @@
     },
     {
       "name": "conab-prohort",
-      "status": "ok",
-      "accepted": 15822
+      "status": "warning",
+      "accepted": 0,
+      "message": "fetch failed"
     },
     {
       "name": "ibge-sinapi",
@@ -51,7 +52,7 @@
     {
       "name": "bcb-ptax",
       "status": "ok",
-      "accepted": 244
+      "accepted": 245
     },
     {
       "name": "community-nfce",
